@@ -1,18 +1,19 @@
 # Backup Utility
-A Simple Backup Utility for Linux, built entirely in Bash. \
-**Current Version** : V1.0
+A Simple and Quick Backup Utility for Linux, built entirely in a single Bash script.
 
-# Features
+## Features
 - Simple and Easy to use
 - Creates backup folder with timestamp
-- User can add individual file or folder
-- **Complete Backup** : A Function that backups some predefined directories
+- User can add individual file or folder for Backup
+- **Complete Backup** : Backups some predefined directories
 - Complete Backup in just 2 clicks
+- Create a .zip archive of backup directory
 
-# How to Use :
-- Download the File
-- run ```chmod +x <file path>```
-- Now you can run the script in Terminal Anytime.
+## Current Version : v2.0
+### Dependencies : zip
+### What's New ?
+- Archive Creation
+- Better command messages
 
-# Preview
-<img alt="image" src="screenshot_20261203_202647.png" />
+## Preview
+<img alt="image" src="screenshot_20261213_162026.png" />
